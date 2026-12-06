@@ -1,0 +1,95 @@
+# Privacy Policy for Forest City
+
+**Last updated:** December 5, 2026  
+**App Name:** Forest City  
+**Bundle Identifier:** `ca.forestcity.app`  
+**Contact Email:** [dudeofthedoodads@gmail.com](mailto:dudeofthedoodads@gmail.com)
+
+---
+
+## 1. Overview
+
+This Privacy Policy describes how **Forest City** (`ca.forestcity.app`), an independent iOS app created for residents and visitors of London, Ontario, handles information. Privacy is built into the core of the app: Forest City operates without user accounts, without behavioral tracking, and without third-party advertising SDKs.
+
+**Independent Project Disclaimer:** Forest City is an independent community project and is not affiliated with, endorsed by, or sponsored by the City of London or the London Transit Commission (LTC).
+
+---
+
+## 2. Information We Do Not Collect
+
+Forest City does not collect, store on remote servers, sell, or share personal information. The app includes:
+
+- No user accounts or sign-ins.
+- No third-party ad networks or cross-app tracking.
+- No remote analytics SDKs or user profiling.
+
+---
+
+## 3. Location Data
+
+When you grant **While Using the App** location permission, your device GPS coordinates are used strictly on your device and in real-time queries for:
+
+- Finding your City of London garbage collection zone, Z.-1 zoning classification, and ward.
+- Displaying nearby London Transit stops, bus arrival predictions, and transit directions.
+- Centering maps around you in the Transit and Trails tabs.
+
+Your location is never uploaded to developer-owned servers or shared for advertising. You may revoke location permission at any time in iOS Settings and enter London addresses manually.
+
+---
+
+## 4. Local Notifications
+
+If you enable Trash Day Notifications, reminders for upcoming collection days are scheduled locally on your device via Apple `UNUserNotificationCenter`. No device push tokens or personal schedules are sent to external servers.
+
+---
+
+## 5. On-Device Storage and Trail Log Photos
+
+All personal preferences and saved items remain locally on your iPhone or iPad (`UserDefaults` and the app's local Documents directory):
+
+- Saved Home and Secondary addresses and waste zones.
+- Active tab customization, startup tab, and selected app icon style.
+- Saved transit routes, recent trip destinations, and shop edits.
+- **Trail Log:** Favourite trails, visit notes, timestamps, and any photos selected with Apple's system `PhotosPicker` are saved locally inside the app's Documents folder and are never uploaded externally.
+
+Uninstalling Forest City removes all locally stored preferences and Trail Log photos from your device.
+
+---
+
+## 6. Third-Party Public Open Data and Services
+
+To load live public information, the app connects directly from your device to:
+
+- **City of London GIS & Open Data** (`maps.london.ca`, `london.ca`) for address geocoding, collection zones, zoning, wards, by-laws, council contacts, and local trail paths.
+- **Recycle Coach API** (`ca-web.apigw.recyclecoach.com`, `cdn.recyclecoach.com`) for collection schedules and waste education blog articles.
+- **London Transit Commission Open Data** (`gtfs.ltconline.ca`) for live bus positions and arrival predictions.
+- **Apple MapKit** for map tiles, local search, and business metadata lookups.
+- **Wikimedia Commons, Wikipedia & Open-Elevation** for trail photos and elevation profiles.
+- **Website Favicons & Public Contact Links** to display shop icons and published `mailto:` contact links.
+
+Opening external apps or websites (such as Apple Maps, Google Maps, Waze, Safari, X, or Facebook) is subject to those services' respective privacy policies.
+
+---
+
+## 7. Feedback and Support Emails
+
+Choosing to submit feedback or a shop edit report opens your email client pre-addressed to `dudeofthedoodads@gmail.com`. Sending an email is voluntary, and any information you share is used only to improve Forest City or reply to your inquiry.
+
+---
+
+## 8. Children's Privacy
+
+Forest City does not knowingly collect personal information from anyone, including children under 13, and contains no social feeds or targeted advertising.
+
+---
+
+## 9. Changes to This Policy
+
+Updates to this Privacy Policy will be posted at this repository and website with an updated revision date.
+
+---
+
+## 10. Contact
+
+Questions or privacy inquiries can be sent to:  
+**Email:** [dudeofthedoodads@gmail.com](mailto:dudeofthedoodads@gmail.com)
