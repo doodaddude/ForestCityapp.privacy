@@ -3,10 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Forest City App Privacy Policy</title>
   <meta name="description" content="Privacy Policy for the Forest City iOS app (ca.forestcity.app), an independent guide to London, Ontario.">
   <style>
     :root {
+      color-scheme: light dark;
       --bg: #f4f7f4;
       --card: #ffffff;
       --text: #152118;
@@ -183,6 +185,63 @@
       color: var(--muted);
     }
 
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .top-nav-brand {
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .top-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .top-nav-links a {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+      border: 1.5px solid transparent;
+      text-decoration: none;
+    }
+
+    .top-nav-links a:hover {
+      color: var(--text);
+      background: var(--accent-soft);
+      text-decoration: none;
+    }
+
+    .top-nav-links a[aria-current="page"] {
+      color: var(--text);
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .top-nav-links a:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
     @media (max-width: 600px) {
       .hero {
         padding: 26px 22px;
@@ -198,10 +257,19 @@
 </head>
 <body>
   <main class="wrap">
+    <nav class="top-nav" aria-label="Primary">
+      <a class="top-nav-brand" href="https://doodaddude.github.io/ForestCity/">Forest City</a>
+      <div class="top-nav-links">
+        <a href="https://doodaddude.github.io/ForestCity/">Overview</a>
+        <a href="https://doodaddude.github.io/ForestCity/support.html">Support</a>
+        <a href="./" aria-current="page">Privacy</a>
+      </div>
+    </nav>
+
     <header class="hero">
-      <div class="badge">Forest City · ca.forestcity.app</div>
+      <div class="badge">Forest City &middot; ca.forestcity.app</div>
       <h1>Privacy Policy</h1>
-      <p class="subtitle">Last updated: December 5, 2026 · Built independently for London, Ontario</p>
+      <p class="subtitle">Last updated: December 6, 2026 &middot; Built independently for London, Ontario</p>
     </header>
 
     <section class="highlights" aria-label="Privacy at a glance">
@@ -246,7 +314,7 @@
       <ul>
         <li>Looking up your City of London garbage collection zone, Z.-1 zoning, and municipal ward.</li>
         <li>Showing nearby London Transit stops, bus arrival estimates, and transit trip planning starting points.</li>
-        <li>Centering interactive maps on your location in the Transit and Trails tabs.</li>
+        <li>Centering interactive maps on your location in the Transit, Property &amp; Trees, and Trails tabs.</li>
       </ul>
       <p>
         Your location is used in real time on your device and in direct municipal/map lookups. It is never stored on a developer server or shared for marketing. You can disable location permission at any time in iOS Settings, and you can manually type any address instead.
@@ -265,6 +333,7 @@
         <li>Saved Home and Secondary addresses and waste collection zones.</li>
         <li>Tab bar layout, startup tab, and custom app icon preference.</li>
         <li>Favourite bus routes, recent trip places, local shop edits, and cached directory metadata.</li>
+        <li><strong>Temporary Property Details Cache:</strong> Public municipal parcel records retrieved for inspected properties are cached locally in the app's <code>Caches</code> directory (<code>PropertyDetailsCache.json</code>, up to 24 hours) so repeated lookups load quickly and place less load on public servers.</li>
         <li><strong>Trail Log entries and photos:</strong> Favourite trails, visit notes, timestamps, and any photos you choose to attach via the system <code>PhotosPicker</code> are stored strictly inside your device's local Documents directory. Photos are never uploaded to external servers.</li>
       </ul>
       <p>Deleting a visit or uninstalling the app removes this local data from your device.</p>
@@ -274,9 +343,9 @@
         To provide live London, Ontario information, Forest City communicates directly from your device with public open data endpoints and standard platform services:
       </p>
       <ul>
-        <li><strong>City of London GIS &amp; Open Data</strong> (<code>maps.london.ca</code>, <code>london.ca</code>): address geocoding, garbage zones, zoning, wards, council directory, by-laws, and local trail geometry.</li>
+        <li><strong>City of London GIS &amp; Open Data</strong> (<code>maps.london.ca</code>, <code>london.ca</code>, <code>service.london.ca</code>): address geocoding, garbage zones, parcel boundaries, zoning, 2026 aerial imagery, active city tree inventory, Tree Protection By-law status, wards, council directory, by-laws, local trail geometry, and optional user-initiated forestry issue reporting links.</li>
         <li><strong>Recycle Coach Municipal Waste API</strong> (<code>ca-web.apigw.recyclecoach.com</code>, <code>cdn.recyclecoach.com</code>): curbside collection schedules and waste education blog posts.</li>
-        <li><strong>London Transit Commission Open Data</strong> (<code>gtfs.ltconline.ca</code>): real-time GTFS-RT vehicle positions and trip predictions.</li>
+        <li><strong>London Transit Commission Open Data &amp; Stateless Edge Relay</strong> (<code>forest-city-ltc-proxy.dudeofthedoodads.workers.dev</code>, with direct fallback to <code>gtfs.ltconline.ca</code>): real-time GTFS-RT vehicle positions and trip predictions. The dedicated Cloudflare edge relay is stateless, holds only public LTC transit feed responses for 10 to 25 seconds to protect upstream bandwidth, and does not log or store user accounts, device identifiers, or personal data.</li>
         <li><strong>Apple MapKit</strong>: map tiles, local business search, and metadata refresh.</li>
         <li><strong>Wikimedia Commons, Wikipedia &amp; Open-Elevation</strong>: public geo-tagged trail photos and elevation statistics.</li>
         <li><strong>Website Favicons &amp; Homepage Contact Scan</strong>: when browsing or opening local shops, the app may request public favicon images and scan a shop's public homepage for a published <code>mailto:</code> contact address.</li>
@@ -304,12 +373,15 @@
       <p>
         If you have any questions or privacy requests regarding Forest City, please contact the developer directly at:<br>
         <strong>Email:</strong> <a href="mailto:dudeofthedoodads@gmail.com">dudeofthedoodads@gmail.com</a><br>
+        <strong>Website &amp; Support:</strong> <a href="https://doodaddude.github.io/ForestCity/support.html">doodaddude.github.io/ForestCity/support.html</a><br>
         <strong>GitHub:</strong> <a href="https://github.com/doodaddude/ForestCityapp.privacy">github.com/doodaddude/ForestCityapp.privacy</a>
       </p>
     </article>
 
     <footer class="footer">
-      Forest City · Independent Guide to London, Ontario
+      Forest City &middot; Independent Guide to London, Ontario &middot;
+      <a href="https://doodaddude.github.io/ForestCity/">Overview</a> &middot;
+      <a href="https://doodaddude.github.io/ForestCity/support.html">Support</a>
     </footer>
   </main>
 </body>

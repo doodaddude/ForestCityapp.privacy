@@ -1,8 +1,11 @@
 # Privacy Policy for Forest City
 
-**Last updated:** December 5, 2026  
+**Last updated:** December 6, 2026  
 **App Name:** Forest City  
 **Bundle Identifier:** `ca.forestcity.app`  
+**Marketing URL:** https://doodaddude.github.io/ForestCity/  
+**Support URL:** https://doodaddude.github.io/ForestCity/support.html  
+**Privacy Policy URL:** https://doodaddude.github.io/ForestCityapp.privacy/  
 **Contact Email:** [dudeofthedoodads@gmail.com](mailto:dudeofthedoodads@gmail.com)
 
 ---
@@ -31,7 +34,7 @@ When you grant **While Using the App** location permission, your device GPS coor
 
 - Finding your City of London garbage collection zone, Z.-1 zoning classification, and ward.
 - Displaying nearby London Transit stops, bus arrival predictions, and transit directions.
-- Centering maps around you in the Transit and Trails tabs.
+- Centering maps around you in the Transit, Property & Trees, and Trails tabs.
 
 Your location is never uploaded to developer-owned servers or shared for advertising. You may revoke location permission at any time in iOS Settings and enter London addresses manually.
 
@@ -50,6 +53,7 @@ All personal preferences and saved items remain locally on your iPhone or iPad (
 - Saved Home and Secondary addresses and waste zones.
 - Active tab customization, startup tab, and selected app icon style.
 - Saved transit routes, recent trip destinations, and shop edits.
+- **Temporary Property Cache:** Public municipal parcel records for recently viewed properties are cached locally in the app's `Caches` directory (`PropertyDetailsCache.json`, up to 24 hours) to speed up repeated lookups and reduce load on municipal servers.
 - **Trail Log:** Favourite trails, visit notes, timestamps, and any photos selected with Apple's system `PhotosPicker` are saved locally inside the app's Documents folder and are never uploaded externally.
 
 Uninstalling Forest City removes all locally stored preferences and Trail Log photos from your device.
@@ -60,9 +64,9 @@ Uninstalling Forest City removes all locally stored preferences and Trail Log ph
 
 To load live public information, the app connects directly from your device to:
 
-- **City of London GIS & Open Data** (`maps.london.ca`, `london.ca`) for address geocoding, collection zones, zoning, wards, by-laws, council contacts, and local trail paths.
+- **City of London GIS & Open Data** (`maps.london.ca`, `london.ca`, `service.london.ca`) for address geocoding, collection zones, parcel lines, zoning, 2026 aerial imagery, city tree inventory, Tree Protection By-law status, wards, by-laws, council contacts, local trail paths, and user-initiated forestry issue reporting links.
 - **Recycle Coach API** (`ca-web.apigw.recyclecoach.com`, `cdn.recyclecoach.com`) for collection schedules and waste education blog articles.
-- **London Transit Commission Open Data** (`gtfs.ltconline.ca`) for live bus positions and arrival predictions.
+- **London Transit Commission Open Data & Stateless Edge Relay** (`forest-city-ltc-proxy.dudeofthedoodads.workers.dev`, with automatic fallback to `gtfs.ltconline.ca`) for live bus positions and arrival predictions. The dedicated Cloudflare edge relay caches only public LTC feed responses for 10 to 25 seconds and does not collect or store personal data or device identifiers.
 - **Apple MapKit** for map tiles, local search, and business metadata lookups.
 - **Wikimedia Commons, Wikipedia & Open-Elevation** for trail photos and elevation profiles.
 - **Website Favicons & Public Contact Links** to display shop icons and published `mailto:` contact links.
@@ -92,4 +96,6 @@ Updates to this Privacy Policy will be posted at this repository and website wit
 ## 10. Contact
 
 Questions or privacy inquiries can be sent to:  
-**Email:** [dudeofthedoodads@gmail.com](mailto:dudeofthedoodads@gmail.com)
+**Email:** [dudeofthedoodads@gmail.com](mailto:dudeofthedoodads@gmail.com)  
+**Support & Help:** https://doodaddude.github.io/ForestCity/support.html  
+**App Overview:** https://doodaddude.github.io/ForestCity/
