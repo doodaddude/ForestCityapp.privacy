@@ -6,29 +6,32 @@
   <meta name="color-scheme" content="light dark">
   <title>Forest City App Privacy Policy</title>
   <meta name="description" content="Privacy Policy for the Forest City iOS app (ca.forestcity.app), an independent guide to London, Ontario.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light dark;
-      --bg: #f4f7f4;
+      --bg: #f4f5f2;
       --card: #ffffff;
-      --text: #152118;
-      --muted: #4b5d50;
-      --accent: #1f853d;
+      --text: #0f1613;
+      --muted: #46544d;
+      --accent: #0b7a3b;
       --accent-soft: #e6f4ea;
-      --border: #dce7de;
-      --shadow: 0 10px 30px rgba(17, 41, 24, 0.06);
+      --border: #0f1613;
+      --shadow: 6px 6px 0 rgba(15, 22, 19, 0.92);
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0e1310;
-        --card: #161f19;
-        --text: #eef5f0;
-        --muted: #a3b8a9;
-        --accent: #38c162;
+        --bg: #0d1512;
+        --card: #15211c;
+        --text: #f4f5f2;
+        --muted: #b4c6bc;
+        --accent: #4ade80;
         --accent-soft: #173020;
-        --border: #25352a;
-        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+        --border: #2a4136;
+        --shadow: 6px 6px 0 rgba(0, 0, 0, 0.55);
       }
     }
 
@@ -38,11 +41,24 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(rgba(15, 22, 19, 0.06) 1px, transparent 1px),
+        var(--bg);
+      background-size: 22px 22px;
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      letter-spacing: -0.025em;
+    }
+    main, .card, article {
+      border-radius: 8px !important;
+      border: 2px solid var(--border) !important;
+      box-shadow: var(--shadow) !important;
+    }
     }
 
     .wrap {
