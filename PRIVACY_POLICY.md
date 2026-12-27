@@ -12,19 +12,17 @@
 
 ## 1. Overview
 
-This Privacy Policy describes how **Forest City** (`ca.forestcity.app`), an independent iOS app created for residents and visitors of London, Ontario, handles information. Privacy is built into the core of the app: Forest City operates without user accounts, without behavioral tracking, and without third-party advertising SDKs.
+This Privacy Policy describes how **Forest City** (`ca.forestcity.app` on iOS & Android, and `https://forestcity.doodaddude.ca` on Web), an independent community guide created for residents and visitors of London, Ontario, handles information. Forest City operates without user accounts or developer-owned cloud profiles.
 
 **Independent Project Disclaimer:** Forest City is an independent community project and is not affiliated with, endorsed by, or sponsored by the City of London or the London Transit Commission (LTC).
 
 ---
 
-## 2. Information We Do Not Collect
+## 2. Information We Do Not Collect & Banner Advertising
 
-Forest City does not collect, store on remote servers, sell, or share personal information. The app includes:
+Forest City does not collect, store on developer-owned servers, sell, or share personal information, and has no user accounts or sign-ins.
 
-- No user accounts or sign-ins.
-- No third-party ad networks or cross-app tracking.
-- No remote analytics SDKs or user profiling.
+- **Banner Advertising:** The iOS, Android, and Web apps may display a bottom banner ad powered by **Google AdMob** (mobile) or **Google AdSense** (web). Google may process standard device/network signals (such as IP address or advertising/device identifiers where permitted by your OS settings) to serve and measure banner ads.
 
 ---
 
